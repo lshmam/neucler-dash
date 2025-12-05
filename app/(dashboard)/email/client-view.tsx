@@ -253,7 +253,7 @@ export function EmailClientView({ initialCampaigns, merchantId }: EmailPageProps
 
                                     <div className="space-y-1">
                                         <div className="flex items-center gap-1.5 text-xs text-muted-foreground">
-                                            <AlertCircle className="h-3.5 w-3.5 text-red-500" /> Spam
+                                            <AlertCircle className="h-3.5 w-3.5 text-red-500" /> Span
                                         </div>
                                         <div className="font-semibold text-lg">{c.complaint_count || 0}</div>
                                     </div>
